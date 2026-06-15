@@ -150,6 +150,15 @@ O tema de hoje é: [preenche aqui]
 O pilar é: [preenche aqui]
 
 
+
+
+---
+
+
+# ↓ Os cards começam aqui. 
+Escolha o grupo pelo que você quer comunicar.
+
+
 # Quem eu sou · Feed
 
 
